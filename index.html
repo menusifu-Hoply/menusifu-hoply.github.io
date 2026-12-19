@@ -2092,169 +2092,6 @@ dialog.rw-form{width:min(790px,95vw)}
  .rw-step .iconbtn{width:32px}
  .rw-form .small,.rw-heading small{font-size:12px}
 }
-/* Dedicated, optional hands-on link. The normal register keeps its own shell. */
-.showcase{min-height:100dvh;background:linear-gradient(180deg,#efeffd00 55%,#f6f7fb),radial-gradient(ellipse at 68% 0,#e9e8ff,transparent 66%),#f6f7fb;color:var(--ink);--ex-gap:clamp(16px,1.65vw,25px)}
-.showcase header{display:block;padding:0;background:#fff;border-bottom:1px solid var(--line)}
-.ex-bar,.ex-brand,.ex-bar a,.ex-tabs,.ex-heading,.ex-subtitle,.ex-line,.ex-count,.ex-actions,.ex-note,.ex-footer,.ex-due,.ex-hero,.ex-tag,.ex-person,.ex-dish,.ex-prizes>div{display:flex;align-items:center;gap:10px}
-.ex-bar,.ex-count,.ex-heading,.ex-line,.ex-subtitle,.ex-due,.ex-hero{justify-content:space-between}
-.ex-bar,.ex-wrap{max-width:1180px;margin:auto;padding:0 34px}
-.ex-bar{min-height:80px;display:grid;grid-template-columns:1fr auto 1fr}
-.ex-brand{font:900 27px/1 'Segoe UI',sans-serif;letter-spacing:-1.4px}
-.ex-brand>svg{width:40px;height:40px}
-.ex-brand span{border-left:1px solid var(--line);margin-left:5px;padding:4px 0 4px 15px;font-size:14px;font-weight:600;letter-spacing:0;color:var(--dim)}
-.ex-tabs{padding:5px;background:#f2f3fa;border-radius:14px;gap:3px}
-.ex-tabs button,.ex-bar a,.ex-reset,.ex-next{font-weight:600;color:#555d78;font-size:14px;padding:0 17px;min-height:39px}
-.ex-tabs button[aria-pressed=true]{background:#fff;color:var(--p2);box-shadow:0 2px 6px #27226e1f,0 0 0 1px #e0e1f2}
-.ex-tabs button:hover,.ex-bar a:hover,.ex-reset:hover,.ex-next:hover{background:#eae9ff;color:var(--p2)}
-.ex-bar a{border:1px solid #dcdef0;border-radius:11px;justify-self:end;text-decoration:none;gap:7px}
-.ex-heading{margin:clamp(22px,4.5vh,48px) 0 21px;gap:5px}
-.ex-heading h1{font-size:clamp(24px,2.4vw,32px);line-height:1.35}
-.ex-reset{padding:0 8px;white-space:nowrap}
-.ex-columns{display:grid;grid-template-columns:1.3fr 1fr;gap:var(--ex-gap);align-items:stretch}
-.ex-panel{border:1px solid #e0e2ef;border-radius:23px;background:#fff;box-shadow:0 9px 30px #2c2f7108;padding:var(--ex-gap);min-width:0;display:flex;flex-direction:column}
-.ex-side{padding-inline:clamp(20px,2.2vw,32px)}
-.ex-hero{background:#eeecff;border-radius:16px;padding:19px 1% 19px 5%;min-height:146px;overflow:hidden}
-.ex-hero small,.ex-subtitle small,.ex-dish small,.ex-count small,.ex-person small,.ex-clocks small,.ex-progress small{font-size:14px;color:var(--dim);display:block;font-weight:500}
-.ex-hero small{color:var(--p2);font-weight:600}
-.ex-hero h2{font-size:clamp(20px,1.8vw,25px);margin:5px 0}
-.ex-hero p{color:#535579;font-size:15px}
-.ex-hero .art{width:36%;height:112px}
-.ex-family{background:#ecf6ff}
-.ex-count{padding:21px 2px;margin-bottom:19px;border-bottom:1px solid var(--line)}
-.ex-count strong{font-size:29px;line-height:1.4}
-.ex-count strong small,.ex-progress small{display:inline}
-.ex-action,.ex-less,.ex-next{min-height:46px;padding:0 18px;font-size:16px;gap:8px}
-.ex-action{background:var(--p);color:white;box-shadow:0 4px 12px #5138cc22}
-.ex-action:hover{background:var(--p2);box-shadow:0 4px 17px #5138cc30}
-.ex-less{border:1px solid #d7daeb;color:var(--p2)}
-.ex-dishes,.ex-clocks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:13px 0 18px}
-.ex-dish{background:#fff7e9;border-radius:14px;padding:14px 10px;gap:6px}
-.ex-dish:nth-child(2){background:#e6f8f2}
-.ex-dish i{width:30%;max-width:69px}
-.ex-dish svg,.ex-prizes svg{width:100%;height:auto}
-.ex-dish small{font-size:13px;color:#4e5767}
-.ex-dish b{font-size:22px;line-height:1.5}
-.ex-dish em{display:inline-block;font:600 13px/1.3 'Segoe UI',sans-serif;color:#047257;background:white;border-radius:6px;padding:3px 7px;vertical-align:3px;margin-left:7px}
-.ex-note,.ex-footer{font-size:14px;color:#565c74;line-height:1.6}
-.ex-note{margin-top:auto;padding:6px 0 0}
-.ex-note svg{color:var(--p)}
-.ex-gain,.ex-gain svg{color:#007567}
-.ex-tag{color:#007567;background:#e0f8ee;padding:5px 12px;border-radius:20px;font-size:14px;gap:4px;white-space:nowrap;font-weight:600}
-.ex-bill{display:grid;gap:12px;margin:19px 0;border-top:1px dashed #d6d9e9;padding-top:17px}
-.ex-line{font-size:16px}
-.ex-line span{color:#575d77}
-.ex-line.ex-color span,.ex-line.ex-color b{color:var(--p2);font-weight:600}
-.ex-due{border-radius:15px;padding:14px 20px;background:#f1efff;font-weight:600;color:var(--p2);margin-top:auto}
-.ex-due strong{display:flex;align-items:center;gap:7px;font-size:clamp(29px,2.6vw,37px);line-height:1.3;letter-spacing:-1px}
-.ex-due span{color:#626282;font-size:14px;text-align:right}
-.ex-due span b{display:block;color:var(--p2);font-size:19px}
-.ex-next{width:100%;border:1px solid #d9d7f9;color:var(--p2);margin-top:17px}
-.ex-footer{justify-content:center;color:var(--dim);padding:20px 0 24px;font-size:13px;gap:6px}
-.ex-people{margin:8px 0 13px}
-.ex-person{padding:17px 0;gap:14px}
-.ex-person+.ex-person{border-top:1px solid var(--line)}
-.ex-person i{display:block;background:#fff;border-radius:11px;border:1px solid var(--line)}
-.ex-person i svg{width:72px;height:72px}
-.ex-person b{font-size:18px}
-.ex-person small{margin-top:3px}
-.ex-person>:last-child{margin-left:auto}
-.ex-progress{background:#f5f6fe;padding:20px;border-radius:15px;margin:22px 0}
-.ex-progress strong{display:block;font-size:34px;margin:2px 0 8px}
-.ex-progress .meter{display:block;height:8px;width:100%;border-radius:6px;background:#e1e1f3;overflow:hidden}
-.ex-progress .meter span{background:var(--p);display:block;height:100%}
-.ex-clocks{margin:0 0 20px}
-.ex-clocks>div{border:1px solid var(--line);padding:15px;border-radius:13px}
-.ex-clocks b{display:block;font-size:22px;margin-top:4px;color:var(--dim)}
-.ex-clocks [data-clock]{color:#037d70}
-.ex-clocks+.ex-next,.ex-prizes+.ex-next{margin-top:auto}
-.ex-court{text-align:center;background:radial-gradient(ellipse at 50% 10%,#fff4de,#ffeadf);border-radius:16px;padding:20px 10px 28px;margin-bottom:12px}
-.ex-court .playart{width:238px;height:163px;max-width:85%;margin:auto}
-.ex-court h2{font-size:26px;margin:5px 0}
-.ex-court p{color:#75504c}
-.ex-court .ex-action{margin-top:19px;min-width:170px}
-.ex-score{margin:19px 0 22px;background:#fff4d8;color:#8e4b00}
-.ex-score strong svg{fill:#ffc142;color:#c67b13}
-.ex-prizes{margin:6px 0 15px}
-.ex-prizes>div{gap:15px;padding:6px 0;font-weight:600}
-.ex-prizes i{width:75px;background:#f5f5fc;border-radius:10px}
-.ex-prizes b{margin-left:auto;color:#8e4b00}
-@media(max-width:1000px){
- .ex-bar,.ex-wrap{padding-inline:20px}
- .ex-bar{min-height:70px}
- .ex-brand span{display:none}
- .ex-columns{grid-template-columns:1.2fr 1fr}
- .ex-hero .art{width:30%}
- .ex-dish{padding:10px 8px}
- .ex-dish small{font-size:12px}
- .ex-dish i{width:26%}
- .ex-action,.ex-less{font-size:14px;padding:0 11px}
- .ex-person{gap:8px}
- .ex-person i svg{width:54px;height:54px}
- .ex-person b{font-size:16px}
- .ex-person small{font-size:12px}
-}
-@media(max-width:790px){
- .ex-wrap{max-width:620px;padding-inline:14px}
- .ex-bar{display:flex;flex-wrap:wrap;gap:8px;padding:11px 14px 10px}
- .ex-brand{font-size:22px;gap:6px}
- .ex-brand span{display:block;font-size:12px;margin-left:4px;padding-left:9px}
- .ex-brand>svg{width:31px;height:31px}
- .ex-bar a{padding:0 9px;min-height:33px;font-size:13px}
- .ex-tabs{order:3;width:100%;gap:0;padding:4px}
- .ex-tabs button{font-size:14px;flex:1;gap:4px;padding:0 2px;min-height:36px}
- .ex-tabs svg{width:16px}
- .ex-columns{grid-template-columns:minmax(0,1fr);gap:12px}
- .ex-heading{margin:15px 0 12px}
- .ex-heading h1{font-size:21px}
- .ex-reset{font-size:12px;gap:4px;padding:0 2px;min-height:32px}
- .ex-panel{padding:14px;border-radius:17px}
- .ex-hero{min-height:94px;padding:12px 1% 12px 13px;border-radius:12px}
- .ex-hero .art{height:75px;width:31%}
- .ex-hero h2,.ex-subtitle h2{font-size:18px;margin:2px 0}
- .ex-hero small,.ex-hero p,.ex-count small,.ex-subtitle small,.ex-tag{font-size:12px}
- .ex-count{padding:12px 0;margin-bottom:13px}
- .ex-count strong{font-size:23px}
- .ex-actions{gap:6px}
- .ex-less,.ex-action{min-height:40px;padding:0 10px;gap:4px}
- .ex-less span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
- .ex-dishes{margin:7px 0 11px;gap:7px}
- .ex-dish{gap:3px;padding:9px 6px;border-radius:11px}
- .ex-dish b{font-size:18px}
- .ex-dish small{font-size:11px}
- .ex-dish i{width:30%;min-width:27px}
- .ex-note{font-size:13px;padding:0;line-height:1.5}
- .ex-side .ex-due{order:-1;margin:0 0 12px;padding:10px 14px}
- .ex-due strong{font-size:28px}
- .ex-side .ex-score{order:0;margin:10px 0 12px}
- .ex-bill{margin:10px 0 0;padding-top:10px;gap:7px}
- .ex-line{font-size:14px}
- .ex-next{font-size:14px;margin-top:12px}
- .ex-footer{font-size:11px;text-align:center}
- .ex-people{margin:4px 0 8px}
- .ex-person{padding:11px 0}
- .ex-person i svg{width:48px;height:48px}
- .ex-progress{padding:12px;margin:12px 0}
- .ex-progress strong{font-size:25px}
- .ex-clocks{gap:8px;margin-bottom:12px}
- .ex-clocks>div{padding:9px}
- .ex-clocks small{font-size:13px}
- .ex-clocks b{font-size:18px}
- .ex-court{padding:12px}
- .ex-court .playart{height:116px}
- .ex-court h2{font-size:21px}
- .ex-court p{font-size:13px}
- .ex-court .ex-action{margin-top:12px}
- .ex-prizes i{width:60px}
-}
-@media(max-width:370px){
- .ex-tabs button{font-size:13px}
- .ex-hero .art{width:26%}
- .ex-person i,.ex-dish i{display:none}
- .ex-dish{padding-left:10px}
- .ex-person .ex-action,.ex-person .ex-less{padding-inline:7px;font-size:13px}
- .ex-heading h1{font-size:19px}
- .ex-brand span{display:none}
-}
 </style></head><body><main id="app"></main><dialog id="dialog"></dialog><div id="toaster" role="status"></div><div id="paper"></div><!-- ISC License
 
 Copyright (c) 2026 Lucide Icons and Contributors
@@ -14177,12 +14014,7 @@ function loadLocal(){
  try{const s=JSON.parse(localStorage.getItem(storeKey));if(s&&s.orders&&s.seq)return s}catch{}
  return fresh();
 }
-// The organization homepage opens the hands-on examples. Existing terminal
-// deep links and the offline register keep their original entry points.
-const showcaseHome=location.hostname==='menusifu-hoply.github.io'&&['/','/index.html'].includes(location.pathname);
-const showcaseFlag=new URLSearchParams(location.search).get('demo');
-const showcaseMode=showcaseFlag==='1'||(showcaseHome&&showcaseFlag===null&&!location.hash);
-let db=showcaseMode?fresh():loadLocal();
+let db=loadLocal();
 function save(){/* Changes are committed once by transact(). */}
 function inPark(){return db.orders.flatMap(o=>o.passes).filter(p=>p.start&&!p.end).length}
 function orderBy(id){return db.orders.find(o=>o.id===+id)}
@@ -14214,7 +14046,6 @@ function deskNav(){
  ).join('')}</div>`).join('')
 }
 function render(){
- if(showcaseMode)return showExperience();
  ptWatchHolds();
  const calendarPosition=terminal==='desk'&&view==='party'&&ptView!=='day'?ptCalendarPosition():null;
  if(terminal!=='desk'){root.innerHTML=terminalBar()+`<section class="terminal-body ${terminal}">${terminalScreen()}</section>`;return}
@@ -15359,7 +15190,7 @@ function absorb(next){
 }
 // Browsers can delay storage events across tabs. Serialize eligibility checks
 // and debits in one read/write transaction, keeping a mirror for first paint.
-const parkStorage=showcaseMode?null:new Promise(resolve=>{
+const parkStorage=new Promise(resolve=>{
  try{
  const req=indexedDB.open(storeKey,1);
  req.onupgradeneeded=()=>req.result.createObjectStore('park');
@@ -15367,7 +15198,6 @@ const parkStorage=showcaseMode?null:new Promise(resolve=>{
  }catch{resolve(null)}
 });
 function transact(fn){
- if(showcaseMode)return fn();
  const update=stored=>{
   const mirror=localOk?getState():null;
   const latest=stored&&(!mirror||stored.version>=mirror.version)?stored:mirror;
@@ -15410,9 +15240,8 @@ function syncFromOther(){
  render();
  if(editing&&id&&document.getElementById(id)){const f=document.getElementById(id);f.value=val;f.dispatchEvent(new Event('input',{bubbles:true}));f.focus()}
 }
-window.addEventListener('storage',ev=>{if(!showcaseMode&&ev.key===storeKey)syncFromOther()});
+window.addEventListener('storage',ev=>{if(ev.key===storeKey)syncFromOther()});
 window.addEventListener('hashchange',()=>{
- if(showcaseMode)return;
  const hash=location.hash;setMode(readMode());
  const [mode,code,subview]=hash.split('/');
  guestRoute(code,subview);
@@ -18262,163 +18091,6 @@ function gsCheckout(r,status){
   <small class="gs-demo">${db.closed?'门店正在交班，请稍后重试':'演示支付，无需输入卡号，不会实际扣款'}</small>`
 }
 
-// The hands-on link uses the same meal quotes, ticket checks and basketball
-// game as the register. A refresh starts over without loading a saved shift.
-const tryScenes=[
- ['party','Cake','生日派对','生日派对临时加人'],
- ['entry','ScanQrCode','分批入园','同一单，分开入园'],
- ['play','Gamepad2','投篮赢星','投篮赢星，凭票兑奖']
-];
-const tryBtn=(key,content,style='',disabled=false)=>
- `<button type="button" data-try="${key}" class="${style}" ${disabled?'disabled':''}>${content}</button>`;
-const tryLine=(label,value,style='')=>`<div class="ex-line ${style}"><span>${label}</span><b>${value}</b></div>`;
-const tryNext=(key,label)=>tryBtn(key,label+icon('ArrowRight',17),'ex-next');
-let demo;
-function startExperience(){
- ptSeedVenue();
- const base=db.parties.find(r=>r.day===db.venueSamplesDay&&r.slot===0&&r.space==='tableC'&&r.foodDraft);
- const full=new URL(location.href);
- if(showcaseHome)full.searchParams.set('demo','0');else full.searchParams.delete('demo');
- full.hash='desk';
- demo={scene:'party',base,kids:base.kids,family:structuredClone(orderBy(1045)),full:full.href,rounds:new Map()};
- document.title='Hoply · 乐园互动体验';
- root.addEventListener('click',e=>{
-  const btn=e.target.closest('[data-try]');
-  if(btn&&!btn.disabled)tryAction(btn.dataset.try)
- });
- setInterval(()=>{for(const el of root.querySelectorAll('[data-clock]'))el.textContent=tryClock(+el.dataset.clock)},1000);
- showExperience()
-}
-function showExperience(){
- const scene=demo.scene;
- const tab=([key,symbol,label])=>`<button type="button" data-try="${key}" aria-pressed="${key===scene}">${icon(symbol,18)}${label}</button>`;
- const focus=document.activeElement?.dataset.try;
- root.innerHTML=`<div class="showcase">
-  <header><div class="ex-bar">
-   <div class="ex-brand">${logo}Hoply<span>乐园 POS 互动体验</span></div>
-   <div class="ex-tabs" role="group" aria-label="选择体验场景">${tryScenes.map(tab).join('')}</div>
-   <a href="${esc(demo.full)}" data-full-pos target="_blank" rel="noopener">完整前台 ${icon('ExternalLink',16)}</a>
-  </div></header>
-  <div class="ex-wrap">
-   <div class="ex-heading"><h1>${tryScenes.find(t=>t[0]===scene)[3]}</h1>${tryBtn('reset',icon('RotateCcw',16)+'重新体验','ex-reset')}</div>
-   <div class="ex-columns">${scene==='party'?tryParty():scene==='entry'?tryEntry():tryPlay()}</div>
-   <div class="ex-footer">${icon('Store',15)} Sunny Bay　·　模拟门店，体验操作不会写入前台订单</div>
-  </div>
- </div>`;
- if(focus)root.querySelector(`[data-try="${focus}"]`)?.focus({preventScroll:true})
-}
-function tryParty(){
- const {base,kids}=demo,space=ptSpaces[base.space],max=ptAvailability(base).max;
- const food=ptPortions(base.foodDraft,base.kids,kids);
- const {cart,charge,diff,total}=ptCountQuote({base,kids,food,include:true});
- const extra=kids-base.kids;
- function dish(key,rule){
-  const item=cafeMenu()[key],added=cart[key]-base.foodDraft.cart[key];
-  return `<div class="ex-dish"><i>${item.art}</i><div><small>${key==='pizza'?'披萨':'果汁'} · ${rule}</small>
-   <b data-figure="${key}">${cart[key]} ${item.unit}</b>${added?`<em>+${added}</em>`:''}</div></div>`
- }
- return `<section class="ex-panel">
-  <div class="ex-hero ex-birthday"><div><small>${ptName(base)}</small><h2>${esc(base.family)} 家庭的生日派对</h2>
-   <p>${ptSlots[base.slot]} · ${space.name}</p></div>${art(3)}</div>
-  <div class="ex-count"><div><small>游玩人数</small><strong>${kids} 人 <small> / 上限 ${max} 人</small></strong></div>
-   <div class="ex-actions">${tryBtn('less',icon('Minus',18)+'<span>减 1 人</span>','ex-less',!extra)}
-    ${tryBtn('more',icon('Plus',19)+'加 1 人','ex-action',kids>=max)}</div></div>
-  <div class="ex-subtitle"><h3>派对配餐</h3><small>随人数调整</small></div>
-  <div class="ex-dishes" aria-live="polite">${dish('pizza','每 '+food.perPizza+' 人 1 份')}${dish('juice','每人 1 杯')}</div>
-  <div class="ex-note ${extra?'ex-gain':''}" role="status">${icon(extra?'CircleCheck':'Users',19)}<span>${extra?
-   `比原预约多 ${extra} 人，加人费 ${money(charge)}，配餐增加 ${money(diff-charge)}`:
-   '原订 6 人，现场多来一位小朋友。点「加 1 人」看配餐和尾款变化。'}</span></div>
- </section>
- <section class="ex-panel ex-side">
-  <div class="ex-subtitle"><h2>到店账单</h2><span class="ex-tag">已付定金</span></div>
-  <div class="ex-bill">
-   ${tryLine(ptPlans[base.plan][0]+' · 含 6 人',money(base.total))}
-   ${tryLine('加人费 × '+extra,money(charge),extra?'ex-color':'')}
-   ${ptDishes.map(k=>tryLine(cafeMenu()[k].name+' × '+cart[k],money(cart[k]*cafeMenu()[k].price),cart[k]>base.foodDraft.cart[k]?'ex-color':'')).join('')}
-   ${tryLine('已付定金','−'+money(base.deposit))}
-  </div>
-  <div class="ex-due" aria-live="polite"><div>到店还需支付<strong>${money(total-base.deposit)}</strong></div>
-   ${diff?`<span>比原预约 <b>+${money(diff)}</b></span>`:`<span>原订 ${base.kids} 人</span>`}</div>
-  ${tryNext('entry','体验分批入园')}
- </section>`
-}
-function tryEntry(){
- const o=orderBy(demo.family.id),n=o.passes.filter(p=>p.start).length;
- const state=p=>p.start?'已入场':needsWaiver(p)?'待签署':'待入场';
- const card=(p,i)=>`<div class="ex-person" data-figure="child${i}"><i>${qrCode(p.code)}</i>
-  <div><b>${esc(guestName(o,p))}</b><small>${state(p)} · ${p.start?timed(p):needsWaiver(p)?'监护人未签署':'协议已签署'}</small></div>
-  ${p.start?`<span class="ex-tag">${icon('Check',15)} 已验票</span>`:needsWaiver(p)?
-    tryBtn('sign','模拟家长签署','ex-less'):tryBtn('scan'+i,icon('ScanLine',18)+'扫码入场','ex-action')}</div>`;
- return `<section class="ex-panel">
-  <div class="ex-hero ex-family"><div><small>家庭订单 · #${o.id}</small><h2>Chen 家庭的电子票</h2><p>儿童 60 分钟票 × 2</p></div>${art(2)}</div>
-  <div class="ex-people">${o.passes.map(card).join('')}</div>
-  <div class="ex-note" role="status">${icon('Clock3',19)}<span>${n===0?'每人一张票，首次验票才开始计时。':n===1?
-   '另一位小朋友还没入场，60 分钟游玩时间完整保留。':'两人都已入场，各自按首次验票时间计时。'}</span></div>
- </section>
- <section class="ex-panel ex-side">
-  <div class="ex-subtitle"><h2>入口验票</h2><span class="ex-tag">已入场 ${n} / 2</span></div>
-  <div class="ex-progress"><b>在场人数</b><strong>${inPark()} <small>/ ${limit} 人</small></strong>${fill(inPark(),limit)}</div>
-  <div class="ex-clocks" aria-live="polite">${o.passes.map(p=>`<div><small>${esc(guestName(o,p))}</small><b ${p.start?`data-clock="${until(p)}"`:''}>${p.start?tryClock(until(p)):'未计时'}</b></div>`).join('')}</div>
-  ${tryNext('play','体验投篮赢星')}
- </section>`
-}
-function tryClock(end){
- const seconds=Math.max(0,Math.ceil((end-now())/1000));
- return [Math.floor(seconds/60),seconds%60].map(n=>String(n).padStart(2,'0')).join(':')
-}
-function tryPlayer(){
- // Continue with the admitted child. Direct visitors get an in-park sample.
- const p=orderBy(demo.family.id).passes.find(p=>p.start&&until(p)>now())||orderBy(1044).passes[0];
- if(!demo.rounds.has(p.code))demo.rounds.set(p.code,{initial:p.stars,before:p.stars});
- return {...ticketBy(p.code),round:demo.rounds.get(p.code)}
-}
-function tryPlay(){
- const {o,p,round}=tryPlayer(),won=p.stars-round.before,played=!p.basket;
- return `<section class="ex-panel">
-  <div class="ex-court">${playArt(2)}<h2>星际投篮</h2><p>每局 5 球 · 每命中 1 球得 10 星</p>
-   ${tryBtn('shoot',icon('CirclePlay',21)+(played?'再玩一局':'开始投篮'),'ex-action')}</div>
-  <div class="ex-note ${played?'ex-gain':''}" role="status">${icon(played?'Trophy':'Goal',20)}<span>${played?
-   `本局命中 ${won/10} 球，获得 ${won} 星。${won?'已记入个人票。':'再试一次吧！'}`:'指针进入绿色区域时，点击「投篮」或按空格键。'}</span></div>
- </section>
- <section class="ex-panel ex-side">
-  <div class="ex-subtitle"><h2>${esc(guestName(o,p))}</h2><span class="ex-tag">个人电子票</span></div>
-  <div class="ex-due ex-score"><div>累计星星<strong>${icon('Star',28)} ${p.stars}</strong></div>
-   <span>本局 <b>+${won} 星</b></span></div>
-  <h3>前台兑奖</h3>
-  <div class="ex-prizes">${gifts.map(([item,price])=>`<div><i>${rwIcon(item)}</i>${item}<b>${price} 星</b></div>`).join('')}</div>
-  ${tryNext('party','体验生日派对')}
- </section>`
-}
-function tryAction(key){
- if(tryScenes.some(t=>t[0]===key)){
-  demo.scene=key;showExperience();window.scrollTo(0,0);return
- }
- const family=orderBy(demo.family.id);
- if(key==='reset'){
-  if(demo.scene==='party')demo.kids=demo.base.kids;
-  if(demo.scene==='entry'){
-   db.orders[db.orders.indexOf(family)]=structuredClone(demo.family);
-   for(const p of family.passes)demo.rounds.delete(p.code)
-  }
-  if(demo.scene==='play'){
-   const {p,round}=tryPlayer();p.stars=round.before=round.initial;p.basket=1
-  }
- }else if(key==='more'||key==='less'){
-  demo.kids=Math.max(demo.base.kids,Math.min(ptAvailability(demo.base).max,demo.kids+(key==='more'?1:-1)))
- }else if(key==='sign'){
-  const p=family.passes[1];
-  p.waiver={version:'DEMO-1',signer:'Alex Chen',lastName:'Chen',at:now(),source:'模拟签署'}
- }else if(key==='scan0'||key==='scan1'){
-  terminal='scan';return useCode(family.passes[Number(key.at(-1))].code)
- }else if(key==='shoot'){
-  const {p,round}=tryPlayer();terminal='play';ride=2;
-  round.before=p.stars;p.basket=1;
-  if(until(p)<=now())p.start=now();
-  return useCode(p.code)
- }
- showExperience()
-}
-
 let counted=null,countedAtVersion=-1;
 function guide(){
  const routes=[
@@ -18548,5 +18220,5 @@ document.addEventListener('keydown',e=>{
  }
 });
 document.addEventListener('fullscreenchange',()=>{let el=$('.max');if(el)el.innerHTML=icon(document.fullscreenElement?'Minimize':'Maximize')});
-if(showcaseMode)startExperience();else initPark()
+initPark()
 })();</script></body></html>
