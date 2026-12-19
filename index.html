@@ -18519,7 +18519,7 @@ function mountPark(own,available){
  function adjust(factor,x=w/2,y=h/2){
  const old=scale
  scale=clamp(scale*factor,fit,Math.max(3,initialScale()*2))
- move((x-w/2)*(scale/old-1),(y-h/2)*(scale/old-1))
+ move((x-w/2)*(1-scale/old),(y-h/2)*(1-scale/old))
  }
  const fingers=new Map()
  function gesture(){
@@ -18559,7 +18559,6 @@ function mountPark(own,available){
 
 
  view.onwheel=e=>{
- if(!e.ctrlKey&&!root.classList.contains('fullMap'))return
  e.preventDefault();const r=view.getBoundingClientRect();adjust(Math.exp(-e.deltaY*.002),e.clientX-r.left,e.clientY-r.top);draw()
  }
  root.querySelectorAll('.tools button').forEach((b,k)=>b.onclick=()=>{
